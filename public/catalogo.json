@@ -1,7 +1,23 @@
 {
-  "updated_at": "2026-12-27T14:15:26.837Z",
+  "updated_at": "2026-12-28T17:33:21.211Z",
   "count": 321,
   "products": [
+    {
+      "id": 8827,
+      "name": "Papel Higiênico Rolinho Folha Dupla | 64 Rolos",
+      "cat": "Papel Higiênico",
+      "desc": "Papel Higiênico Rolinho Folha Dupla 30 m – 0086 O Papel Higiênico Rolinho Folha Dupla é o rolo tradicional de 30…",
+      "img": "img/rolo-papel-higienico.webp",
+      "link": "https://www.higiclear.com/produto/papel-higienico/rolo-papel-higienico/"
+    },
+    {
+      "id": 8829,
+      "name": "Papel Higiênico Industrial 400 m | Fardo 8 Rolos",
+      "cat": "Papel Higiênico",
+      "desc": "Papel Higiênico Industrial Rolo Jumbo 400 m - Optipaper Basic 1732 O Papel Higiênico Industrial OptiPaper Basic é um…",
+      "img": "img/rolo-de-papel-higienico.webp",
+      "link": "https://www.higiclear.com/produto/papel-higienico/rolo-de-papel-higienico/"
+    },
     {
       "id": 35880,
       "name": "Optizyme Detergente Enzimático",
@@ -211,14 +227,6 @@
       "link": "https://www.higiclear.com/produto/produtos-de-limpeza/desinfetante-hospitalar/peracetico/"
     },
     {
-      "id": 8829,
-      "name": "Rolo de Papel Higiênico Industrial - 1732",
-      "cat": "Papel Higiênico",
-      "desc": "Rolo de Papel Higiênico Industrial ou Rolo Jumbo O nosso Rolo de Papel Higiênico Industrial, tipo Jumbo de 400 metros,…",
-      "img": "img/rolo-de-papel-higienico.webp",
-      "link": "https://www.higiclear.com/produto/papel-higienico/rolo-de-papel-higienico/"
-    },
-    {
       "id": 27062,
       "name": "Copo Descartavel Biodegradavel",
       "cat": "Produtos de Limpeza Profissional",
@@ -385,14 +393,6 @@
       "desc": "Papel Higiênico Interfolha Em suma, este produto é o nosso papel higiênico interfolha sendo um dos papéis higiênicos…",
       "img": "img/papel-higienico-interfolha.webp",
       "link": "https://www.higiclear.com/produto/papel-higienico/papel-higienico-interfolha/"
-    },
-    {
-      "id": 8827,
-      "name": "Rolo Papel Higiênico Folha Dupla - 0086",
-      "cat": "Papel Higiênico",
-      "desc": "Rolo de Papel Higiênico O nosso rolo de Papel Higiênico, que é popularmente conhecido como Papel Higiênico Rolinho, foi…",
-      "img": "img/rolo-papel-higienico.webp",
-      "link": "https://www.higiclear.com/produto/papel-higienico/rolo-papel-higienico/"
     },
     {
       "id": 8825,
